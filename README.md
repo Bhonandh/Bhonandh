@@ -142,21 +142,6 @@ Beyond my professional work, I'm passionate about **learning in public**, contri
 
 ---
 
-<!-- ACTIVITY SNAKE -->
-### 🐍 Contribution Activity Matrix
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhonandh/bhonandh/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhonandh/bhonandh/output/github-snake.svg">
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/bhonandh/bhonandh/output/github-snake-dark.svg">
-</picture>
-
-</div>
-
----
-
 <!-- DASHBOARD CONTAINER: COMMUNITY & AWARDS -->
 ## 🏆 Metrics, Leadership & Honors
 
