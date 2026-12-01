@@ -22,7 +22,7 @@
 
 <div align="center">
 
-### 🚀 *"Building production-grade AI applications with LLMs, agents, and modern ML stacks—sharing open-source projects and practical engineering insights that help developers ship faster"*
+### 🚀 *"Building production-grade AI applications with LLMs, agents, and modern ML stacks sharing open-source projects and practical engineering insights that help developers ship faster"*
 
 </div>
 
